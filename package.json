@@ -1,0 +1,47 @@
+{
+  "name": "insurance-premium-dapp",
+  "version": "1.0.0",
+  "description": "Insurance Premium Testing Framework for Blockchain Deployment",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:multibaas": "hardhat test test/MultiBaas.integration.test.js",
+    "test:stress": "hardhat test test/InsurancePremium.stress.test.js",
+    "deploy": "hardhat run scripts/deploy.js",
+    "deploy:localhost": "hardhat run scripts/deploy-local.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy-multinetwork.js --network sepolia",
+    "deploy:multibaas": "hardhat run scripts/deploy-multibaas.js",
+    "deploy:multibaas:localhost": "hardhat run scripts/deploy-multibaas.js --network localhost",
+    "deploy:multibaas:sepolia": "hardhat run scripts/deploy-multibaas.js --network sepolia",
+    "node": "hardhat node",
+    "verify": "hardhat verify",
+    "interact": "hardhat run scripts/interact.js --network localhost",
+    "multibaas:dashboard": "node scripts/multibaas-dashboard.js",
+    "multibaas:analytics": "node scripts/multibaas-dashboard.js analytics",
+    "multibaas:health": "node scripts/multibaas-dashboard.js health",
+    "multibaas:monitor": "node scripts/multibaas-dashboard.js monitor",
+    "multibaas:report": "node scripts/multibaas-dashboard.js report"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^4.9.6",
+    "@types/mocha": "^10.0.6",
+    "chai": "^4.3.7",
+    "ethers": "^6.10.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "blockchain",
+    "insurance",
+    "testing",
+    "ethereum",
+    "smart-contracts"
+  ],
+  "author": "Insurance Premium Tester",
+  "license": "MIT"
+}
